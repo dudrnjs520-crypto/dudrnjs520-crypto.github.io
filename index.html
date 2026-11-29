@@ -70,6 +70,13 @@
   }
   .status b{color:var(--ink);font-weight:600;white-space:nowrap}
   .status .dot{flex:0 0 6px}
+  .store{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin-top:24px}
+  .cta{
+    display:inline-flex;align-items:center;gap:8px;background:var(--amber);color:#141b22;
+    font-weight:700;font-size:.92rem;border-radius:10px;padding:11px 20px;letter-spacing:-.01em;
+  }
+  .cta:hover{background:#f7b158;text-decoration:none}
+  .store .note{margin:0;font-size:.8rem;color:var(--dim);line-height:1.6}
   .dot{width:6px;height:6px;border-radius:50%;background:var(--amber);display:inline-block}
 
   /* 도로 그래픽 */
@@ -162,11 +169,14 @@
       <h1>달리는 트럭<br />디펜스</h1>
       <p class="lead">
         고속도로는 이미 좀비 떼의 것이 되었습니다. 남은 것은 무장 트럭 한 대.
-        짐칸 6칸에 대원을 태우고, 같은 대원끼리 합쳐 진화시키고,
+        짐칸 9칸에 대원을 태우고, 같은 대원끼리 합쳐 진화시키고,
         뒤에서 쫓아오는 좀비를 후방 사격으로 막아내며 목적지까지 달립니다.
         세로 화면, 한 손 조작으로 즐기는 캐주얼 머지 디펜스입니다.
       </p>
-      <div class="status"><span class="dot"></span><b>Google Play</b><span>출시 준비 중 · 무료 (광고·인앱 결제 포함)</span></div>
+      <div class="store">
+        <a class="cta" href="https://m.onestore.co.kr/v2/app/0001013518/about" target="_blank" rel="noopener">원스토어에서 받기</a>
+        <p class="note">무료 · 보상형 광고와 인앱 결제 포함<br />Google Play는 심사 중입니다</p>
+      </div>
     </div>
 
     <div class="scene" aria-hidden="true">
@@ -198,7 +208,7 @@
       <div class="grid">
         <div class="card">
           <span class="k">MERGE</span>
-          <h3>짐칸 6칸, 합성으로 진화</h3>
+          <h3>짐칸 9칸, 합성으로 진화</h3>
           <p>같은 대원·같은 레벨끼리 겹치면 한 단계 진화합니다(최대 Lv.6). 권총 사수·화염방사병·테슬라 공병·저격수·박격포 5종에 히든 조합 2종.</p>
         </div>
         <div class="card">
@@ -209,7 +219,7 @@
         <div class="card">
           <span class="k">MODES</span>
           <h3>네 가지 모드</h3>
-          <p>10개 챕터의 솔로 주행, AI 파트너와 두 차선을 막는 2차선 협동, 끝나지 않는 ∞ 무한 주행, 매주 규칙이 바뀌는 주간 도전.</p>
+          <p>15개 챕터의 솔로 주행, AI 파트너와 두 차선을 막는 2차선 협동, 끝나지 않는 ∞ 무한 주행, 매주 규칙이 바뀌는 주간 도전. 과금 없이 15챕터를 끝까지 갈 수 있습니다.</p>
         </div>
         <div class="card">
           <span class="k">ADS</span>
@@ -222,9 +232,9 @@
     <section>
       <h2><span class="num">02</span> 게임 정보</h2>
       <dl class="info">
-        <div><dt>플랫폼</dt><dd>Android (Google Play)</dd></div>
+        <div><dt>플랫폼</dt><dd>Android (원스토어 정식 출시 · Google Play 심사 중)</dd></div>
         <div><dt>장르</dt><dd>캐주얼 · 머지 · 디펜스</dd></div>
-        <div><dt>이용 요금</dt><dd>무료 · 보상형 광고 및 인앱 결제 6종 포함</dd></div>
+        <div><dt>이용 요금</dt><dd>무료 · 보상형 광고 및 인앱 결제 11종 포함(확률형 아이템 포함)</dd></div>
         <div><dt>지원 언어</dt><dd>한국어 · English</dd></div>
         <div><dt>플레이 방식</dt><dd>세로 화면 · 한 손 조작 · 싱글 플레이(2차선 협동은 AI 파트너)</dd></div>
         <div><dt>데이터 저장</dt><dd>게임 진행은 기기 내 저장 — 인터넷 없이 플레이 가능. 무한 주행 기록은 선택적으로 온라인 랭킹에 공개됩니다. (<a href="privacy.html">개인정보처리방침</a>)</dd></div>
@@ -245,6 +255,7 @@
           문의 <code>dudrnjs520@gmail.com</code>
         </p>
         <div class="links">
+          <a href="https://m.onestore.co.kr/v2/app/0001013518/about">원스토어 상품 페이지</a>
           <a href="privacy.html">개인정보처리방침</a>
           <a href="terms.html">이용약관</a>
           <a href="app-ads.txt">app-ads.txt</a>
