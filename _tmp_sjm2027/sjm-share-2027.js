@@ -129,7 +129,7 @@
     /* 연도 */
     ctx.fillStyle = "#DBBE78";
     ctx.font = "500 44px " + SERIF;
-    ctx.fillText(rec.year + " 정미년", W / 2, 306);
+    ctx.fillText(rec.year + (rec.sewoon ? " " + rec.sewoon + "년" : "년"), W / 2, 306);
 
     if (rec.theme) {
       ctx.fillStyle = "#8d8270";
