@@ -33,6 +33,7 @@
   .wordmark .by{font-size:11px; color:var(--muted); letter-spacing:0}
   .lede{margin:16px 0 0; font-size:14px; color:var(--muted); line-height:1.55}
   .lede b{color:var(--ink); font-weight:600}
+  .trust{margin:5px 0 0; font-size:10.5px; color:var(--muted); opacity:.85}
 
   .deal{padding:22px 0 24px; border-bottom:1px solid var(--line)}
   .kicker{display:flex; align-items:center; gap:8px; font-size:11.5px; color:var(--muted); letter-spacing:.02em}
@@ -44,7 +45,7 @@
     background:linear-gradient(transparent 60%, var(--marker) 60%, var(--marker) 94%, transparent 94%);
     background-repeat:no-repeat}
   .unit .u{font-size:13px; color:var(--muted); padding-bottom:6px}
-  .pack{margin-top:10px; font-size:13px; color:var(--muted); display:flex; align-items:baseline; flex-wrap:wrap; gap:6px}
+  .pack{margin-top:10px; font-size:13px; color:var(--muted); display:flex; align-items:baseline; flex-wrap:wrap; gap:8px}
   .pack s{opacity:.55; font-size:12px}
   .pack b{color:var(--ink); font-size:15.5px; margin:0; letter-spacing:-.02em}
   .pack .off{color:var(--red); font-weight:700}
@@ -91,6 +92,7 @@
     <span class="by" id="by">@choyeonggwon5</span>
   </div>
   <p class="lede" id="lede"><b>단가로만</b> 비교합니다. 100g·100ml·1개당 얼마인지 계산해서 싼 것만 올립니다.</p>
+  <p class="trust">쿠팡 리뷰 233건 쓴 사람이 고른 딜</p>
 
   <main id="list" aria-live="polite"></main>
 
@@ -117,7 +119,7 @@ function dealHTML(d){
   const rows = (d.ladder||[]).map(r=>({q:r.qty, per:r.per ?? Math.round(r.total/r.qty)}));
   const best = rows.length ? Math.min(...rows.map(r=>r.per)) : 0;
   const ladderHTML = rows.length
-    ? `<div class="ladder-cap">${d.ladder_unit||'개당'} 기준 · 많이 담을수록</div><div class="ladder">` +
+    ? `<div class="ladder-cap">${d.ladder_unit||'개당'}당 · 묶음 단가</div><div class="ladder">` +
       rows.map(r=>`<div class="rung${r.per===best?' best':''}"><span class="q">${r.q}개</span><span class="p">${won(r.per)}</span></div>`).join('') +
       `</div>`
     : '';

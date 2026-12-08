@@ -31,6 +31,7 @@
   .principle{margin:11px 0 0; padding-top:10px; border-top:2px solid var(--ink);
     font-size:12.5px; color:var(--muted)}
   .principle b{color:var(--ink); font-weight:700}
+  .trust{margin:4px 0 0; font-size:10.5px; color:var(--muted); opacity:.85}
 
   /* ── 새 딜 알림 ── */
   .fresh{display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:14px;
@@ -53,7 +54,7 @@
     background-repeat:no-repeat; padding:0 2px 2px}
   .unit .u{font-size:12.5px; color:var(--muted); padding-bottom:5px}
 
-  .pack{margin-top:11px; font-size:12.5px; color:var(--muted); display:flex; align-items:baseline; flex-wrap:wrap; gap:6px}
+  .pack{margin-top:11px; font-size:12.5px; color:var(--muted); display:flex; align-items:baseline; flex-wrap:wrap; gap:8px}
   .pack s{opacity:.55; font-size:12px}
   .pack b{color:var(--ink); font-size:15.5px; font-weight:700; letter-spacing:-.02em}
   .pack .off{color:var(--red); font-weight:700; font-size:12.5px}
@@ -107,6 +108,7 @@
       <div class="stamp" id="stamp">—</div>
     </div>
     <p class="principle">100g · 100ml · 1개당 — <b>단가로만</b> 봅니다</p>
+    <p class="trust">쿠팡 리뷰 233건 쓴 사람이 고른 딜</p>
   </header>
 
   <div class="fresh" id="fresh" hidden>
@@ -135,7 +137,7 @@
     const rows = (d.ladder || []).map(r => ({ q: r.qty, per: r.per != null ? r.per : Math.round(r.total / r.qty) }));
     const best = rows.length ? Math.min.apply(null, rows.map(r => r.per)) : null;
     const ladder = rows.length
-      ? '<div class="ladder-cap">' + (d.ladder_unit || '개당') + ' 기준 · 많이 담을수록</div>' +
+      ? '<div class="ladder-cap">' + (d.ladder_unit || '개당') + '당 · 묶음 단가</div>' +
         '<div class="ladder">' +
         rows.map(r => '<div class="rung' + (r.per === best ? ' best' : '') + '">' +
           '<span class="q">' + r.q + '개</span><span class="p">' + won(r.per) + '</span></div>').join('') +
