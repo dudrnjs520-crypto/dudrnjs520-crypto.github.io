@@ -49,6 +49,19 @@
   .pack b{color:var(--ink); font-size:18px; margin:0; letter-spacing:-.025em}
   .pack .off{color:var(--red); font-weight:700; font-size:12.5px}
   .pack-list{margin-top:2px; font-size:11px; color:var(--muted); letter-spacing:0}
+  .badge{font-style:normal; flex:0 0 auto; font-size:10px; font-weight:800; line-height:1.5; letter-spacing:-.01em;
+    padding:1px 6px; border-radius:3px; white-space:nowrap}
+  .badge.low{background:var(--ink); color:var(--paper)}
+  .badge.cheap{color:var(--red); box-shadow:inset 0 0 0 1px currentColor; padding:0 5px}
+  .hist{display:flex; flex-wrap:wrap; align-items:baseline; gap:1px 6px; margin-top:13px; padding-top:9px;
+    border-top:1px dashed var(--line); font-size:11.5px; line-height:1.5; color:var(--muted); letter-spacing:0}
+  .hist b{font-family:var(--display); font-weight:700; font-size:15.5px; line-height:1.1; color:var(--ink);
+    letter-spacing:.005em; font-variant-numeric:tabular-nums}
+  .hist .ar{font-size:10.5px; color:var(--muted)}
+  .hist .pc{font-weight:600; color:var(--muted)}
+  .hist .pc.down{color:var(--red); font-weight:700}
+  .hist .mt{font-size:10.5px; opacity:.85}
+  .hist .hgrp{white-space:nowrap}
   .ladder-cap{margin:14px 0 0; font-size:10.5px; color:var(--muted); letter-spacing:.02em}
   .ladder{display:flex; gap:5px; align-items:stretch; margin-top:6px; overflow-x:auto; padding-bottom:2px;
     scrollbar-width:none}
@@ -114,7 +127,26 @@
 const won = n => n.toLocaleString('ko-KR');
 const feedURL = 'feed.json';
 
+// 60일 이력: 숫자가 실제로 있을 때만 그린다. 없으면 배지도 줄도 만들지 않는다.
+function hist(s6){
+  if(!s6 || typeof s6 !== 'object') return null;
+  const avg = Math.round(Number(s6.avg)), cur = Math.round(Number(s6.current));
+  const min = Number(s6.min), count = Math.round(Number(s6.count));
+  if(!(avg > 0) || !(cur > 0)) return null;
+  const pct = Math.round((cur / avg - 1) * 100);   // 음수 = 60일 평균보다 쌈
+  const badge = (min > 0 && cur <= min)
+    ? '<span class="badge low">역대 60일 최저</span>'
+    : (pct <= -10 ? '<span class="badge cheap">60일 평균보다 쌈</span>' : '');
+  const pc = pct === 0 ? '<span class="pc">평균과 같음</span>'
+    : `<span class="pc${pct < 0 ? ' down' : ''}">평균 대비 ${pct > 0 ? '+' : ''}${pct}%</span>`;
+  const basis = typeof s6.basis === 'string' && s6.basis ? `${s6.basis}당 ` : '';
+  const line = `<div class="hist">60일 평균 ${basis}<b>${won(avg)}원</b><span class="ar">→</span>오늘 <b>${won(cur)}원</b>` +
+    ` <span class="hgrp">${pc}${count > 0 ? ` <span class="mt">· ${count}건 기준</span>` : ''}</span></div>`;
+  return { badge, line };
+}
+
 function dealHTML(d){
+  const h = hist(d.stats_60d);
   const rows = (d.ladder||[]).map(r=>({q:r.qty, per:r.per ?? Math.round(r.total/r.qty)}));
   const best = rows.length ? Math.min(...rows.map(r=>r.per)) : 0;
   const ladderHTML = rows.length
@@ -123,7 +155,7 @@ function dealHTML(d){
       `</div>`
     : '';
   return `<article class="deal">
-    <div class="kicker"><span class="cat">${d.category||''}</span><span class="vtag">${d.verified||'단가 검증'}</span></div>
+    <div class="kicker"><span class="cat">${d.category||''}</span><span class="vtag">${d.verified||'단가 검증'}</span>${h ? h.badge : ''}</div>
     <h2 class="name">${d.title}</h2>
     ${d.unit ? `<div class="unit"><span class="n">${won(d.unit.value)}</span><span class="u">원 / ${d.unit.basis}</span></div>` : ''}
     <div class="pack">
@@ -131,6 +163,7 @@ function dealHTML(d){
       ${d.discount ? `<span class="off">${d.discount}%↓</span>` : ''}
     </div>
     <div class="pack-list">${[(d.list_price?`정상가 ${won(d.list_price)}원`:''), d.price_label, d.pack].filter(Boolean).join(' · ')}</div>
+    ${h ? h.line : ''}
     ${ladderHTML}
     ${d.note ? `<p class="note">${d.note}</p>` : ''}
     <div class="facts">
