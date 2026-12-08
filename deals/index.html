@@ -44,16 +44,15 @@
     background:linear-gradient(transparent 60%, var(--marker) 60%, var(--marker) 94%, transparent 94%);
     background-repeat:no-repeat}
   .unit .u{font-size:13px; color:var(--muted); padding-bottom:6px}
-  .pack{margin-top:10px; font-size:13px; color:var(--muted)}
-  .pack s{opacity:.65}
-  .pack b{color:var(--ink); font-size:15px; margin:0 6px}
+  .pack{margin-top:10px; font-size:13px; color:var(--muted); display:flex; align-items:baseline; flex-wrap:wrap; gap:6px}
+  .pack s{opacity:.55; font-size:12px}
+  .pack b{color:var(--ink); font-size:15.5px; margin:0; letter-spacing:-.02em}
   .pack .off{color:var(--red); font-weight:700}
-  .pack .pl{margin-left:6px; font-size:11.5px}
-  .ladder{display:flex; gap:6px; align-items:stretch; margin-top:14px; overflow-x:auto; padding-bottom:2px;
+  .pack .sub{font-size:11.5px}
+  .ladder-cap{margin:14px 0 0; font-size:10.5px; color:var(--muted); letter-spacing:.02em}
+  .ladder{display:flex; gap:5px; align-items:stretch; margin-top:6px; overflow-x:auto; padding-bottom:2px;
     scrollbar-width:none}
   .ladder::-webkit-scrollbar{display:none}
-  .ladder .lg{flex:0 0 auto; font-size:10.5px; color:var(--muted); align-self:center; padding-right:2px;
-    writing-mode:vertical-rl; letter-spacing:.06em}
   .rung{flex:0 0 auto; border:1px solid var(--line); border-radius:5px; background:var(--card);
     padding:6px 9px; text-align:center; min-width:58px}
   .rung .q{font-size:10.5px; color:var(--muted); display:block}
@@ -118,7 +117,7 @@ function dealHTML(d){
   const rows = (d.ladder||[]).map(r=>({q:r.qty, per:r.per ?? Math.round(r.total/r.qty)}));
   const best = rows.length ? Math.min(...rows.map(r=>r.per)) : 0;
   const ladderHTML = rows.length
-    ? `<div class="ladder"><div class="lg">${d.ladder_unit||'개당'}</div>` +
+    ? `<div class="ladder-cap">${d.ladder_unit||'개당'} 기준 · 많이 담을수록</div><div class="ladder">` +
       rows.map(r=>`<div class="rung${r.per===best?' best':''}"><span class="q">${r.q}개</span><span class="p">${won(r.per)}</span></div>`).join('') +
       `</div>`
     : '';
@@ -130,7 +129,7 @@ function dealHTML(d){
       ${d.list_price ? `<s>${won(d.list_price)}원</s>` : ''}
       <b>${won(d.price)}원</b>
       ${d.discount ? `<span class="off">${d.discount}%↓</span>` : ''}
-      ${d.price_label ? `<span class="pl">${d.price_label}</span>` : ''}
+      ${(d.price_label||d.pack) ? `<span class="sub">${[d.price_label,d.pack].filter(Boolean).join(' · ')}</span>` : ''}
     </div>
     ${ladderHTML}
     ${d.note ? `<p class="note">${d.note}</p>` : ''}
