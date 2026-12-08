@@ -130,11 +130,12 @@ const feedURL = 'feed.json';
 // 60일 이력: 숫자가 실제로 있을 때만 그린다. 없으면 배지도 줄도 만들지 않는다.
 function hist(s6){
   if(!s6 || typeof s6 !== 'object') return null;
-  const avg = Math.round(Number(s6.avg)), cur = Math.round(Number(s6.current));
+  const avgRaw = Number(s6.avg), curRaw = Number(s6.current);
+  if(!(avgRaw > 0) || !(curRaw > 0)) return null;   // 숫자가 없으면 아무것도 그리지 않는다
+  const avg = Math.round(avgRaw), cur = Math.round(curRaw);
   const min = Number(s6.min), count = Math.round(Number(s6.count));
-  if(!(avg > 0) || !(cur > 0)) return null;
-  const pct = Math.round((cur / avg - 1) * 100);   // 음수 = 60일 평균보다 쌈
-  const badge = (min > 0 && cur <= min)
+  const pct = Math.round((curRaw / avgRaw - 1) * 100);   // 음수 = 60일 평균보다 쌈
+  const badge = (min > 0 && curRaw <= min)
     ? '<span class="badge low">역대 60일 최저</span>'
     : (pct <= -10 ? '<span class="badge cheap">60일 평균보다 쌈</span>' : '');
   const pc = pct === 0 ? '<span class="pc">평균과 같음</span>'
