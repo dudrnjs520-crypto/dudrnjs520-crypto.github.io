@@ -1,0 +1,41 @@
+{
+  "brand": "실구매 핫딜",
+  "by": "@choyeonggwon5",
+  "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
+  "updated": "2026-12-08T21:40:00+09:00",
+  "updated_label": "12.08 21:40",
+  "count": 1,
+  "open_slots": 9,
+  "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "deals": [
+    {
+      "id": "prill-baking-soda-lemon-1l",
+      "store": "쿠팡",
+      "category": "주방세제",
+      "title": "프릴 시크릿 오브 베이킹소다 플러스 퓨어레몬향 리필, 1L",
+      "brand": "프릴",
+      "url": "https://link.coupang.com/a/jjCrMBpkm4",
+      "verified": "단가 검증",
+      "price": 4960,
+      "price_label": "와우쿠폰가",
+      "regular": 5180,
+      "list_price": 10900,
+      "discount": 54,
+      "pack": "1L",
+      "unit": { "basis": "100ml", "value": 496 },
+      "ladder_unit": "1L",
+      "ladder": [
+        { "qty": 1, "total": 5180, "per": 5180 },
+        { "qty": 4, "total": 19820, "per": 4955 },
+        { "qty": 6, "total": 26500, "per": 4417 },
+        { "qty": 10, "total": 44160, "per": 4416 },
+        { "qty": 20, "total": 87500, "per": 4375 }
+      ],
+      "review_count": 186631,
+      "shipping": "무료배송 · 내일(12/9) 도착",
+      "note": "낱개 5,180원이면 1L당 5,180원. 20개 묶으면 1L당 4,375원이라 같은 1L를 805원 싸게 사는 셈.",
+      "checked_at": "2026-12-08T21:35:00+09:00",
+      "checked_label": "12.08 21:35 확인"
+    }
+  ]
+}
