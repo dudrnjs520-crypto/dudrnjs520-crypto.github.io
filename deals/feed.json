@@ -2,12 +2,33 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-08T23:39:28+09:00",
-  "updated_label": "12.08 23:39",
-  "count": 2,
-  "open_slots": 8,
+  "updated": "2026-12-09T00:55:22+09:00",
+  "updated_label": "12.09 00:55",
+  "count": 3,
+  "open_slots": 7,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-7519669094",
+      "store": "쿠팡",
+      "category": "식품",
+      "title": "허쉬 초코아몬드 찰떡 파이, 88g, 18개",
+      "url": "https://link.coupang.com/a/jjRfnTSW0y",
+      "verified": "단가 검증",
+      "price": 20310,
+      "list_price": 45000,
+      "discount": 54,
+      "pack": "1.6kg",
+      "unit": {
+        "basis": "100g",
+        "value": 1282
+      },
+      "review_count": 1780,
+      "shipping": "오늘(수) 도착",
+      "note": "18개 20,310원, 100g당 1,282원이에요.",
+      "checked_at": "2026-12-09T00:55:22+09:00",
+      "checked_label": "12.09 00:55 확인"
+    },
     {
       "id": "coupang-8466035436",
       "store": "쿠팡",
