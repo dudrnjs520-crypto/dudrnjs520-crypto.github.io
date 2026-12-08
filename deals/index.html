@@ -45,11 +45,10 @@
     background:linear-gradient(transparent 60%, var(--marker) 60%, var(--marker) 94%, transparent 94%);
     background-repeat:no-repeat}
   .unit .u{font-size:13px; color:var(--muted); padding-bottom:6px}
-  .pack{margin-top:10px; font-size:13px; color:var(--muted); display:flex; align-items:baseline; flex-wrap:wrap; gap:8px}
-  .pack s{opacity:.55; font-size:12px}
-  .pack b{color:var(--ink); font-size:15.5px; margin:0; letter-spacing:-.02em}
-  .pack .off{color:var(--red); font-weight:700}
-  .pack .sub{font-size:11.5px}
+  .pack{margin-top:10px; display:flex; align-items:baseline; gap:8px}
+  .pack b{color:var(--ink); font-size:18px; margin:0; letter-spacing:-.025em}
+  .pack .off{color:var(--red); font-weight:700; font-size:12.5px}
+  .pack-list{margin-top:2px; font-size:11px; color:var(--muted); letter-spacing:0}
   .ladder-cap{margin:14px 0 0; font-size:10.5px; color:var(--muted); letter-spacing:.02em}
   .ladder{display:flex; gap:5px; align-items:stretch; margin-top:6px; overflow-x:auto; padding-bottom:2px;
     scrollbar-width:none}
@@ -128,11 +127,10 @@ function dealHTML(d){
     <h2 class="name">${d.title}</h2>
     ${d.unit ? `<div class="unit"><span class="n">${won(d.unit.value)}</span><span class="u">원 / ${d.unit.basis}</span></div>` : ''}
     <div class="pack">
-      ${d.list_price ? `<s>${won(d.list_price)}원</s>` : ''}
       <b>${won(d.price)}원</b>
       ${d.discount ? `<span class="off">${d.discount}%↓</span>` : ''}
-      ${(d.price_label||d.pack) ? `<span class="sub">${[d.price_label,d.pack].filter(Boolean).join(' · ')}</span>` : ''}
     </div>
+    <div class="pack-list">${[(d.list_price?`정상가 ${won(d.list_price)}원`:''), d.price_label, d.pack].filter(Boolean).join(' · ')}</div>
     ${ladderHTML}
     ${d.note ? `<p class="note">${d.note}</p>` : ''}
     <div class="facts">
