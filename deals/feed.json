@@ -2,12 +2,33 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-08T21:40:00+09:00",
-  "updated_label": "12.08 21:40",
-  "count": 1,
-  "open_slots": 9,
+  "updated": "2026-12-08T23:39:28+09:00",
+  "updated_label": "12.08 23:39",
+  "count": 2,
+  "open_slots": 8,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-8466035436",
+      "store": "쿠팡",
+      "category": "물티슈",
+      "title": "리벤스 스페셜 민트 유아물티슈 캡형",
+      "url": "https://link.coupang.com/a/jjLPkCiwBE",
+      "verified": "단가 검증",
+      "price": 6970,
+      "list_price": 15900,
+      "discount": 56,
+      "pack": "1000매",
+      "unit": {
+        "basis": "1매",
+        "value": 7
+      },
+      "review_count": 44158,
+      "shipping": "내일(수) 12/9 도착",
+      "note": "1매당 7원, 판매가 6,970원에 56% 할인입니다.",
+      "checked_at": "2026-12-08T23:39:28+09:00",
+      "checked_label": "12.08 23:39 확인"
+    },
     {
       "id": "prill-baking-soda-lemon-1l",
       "store": "쿠팡",
