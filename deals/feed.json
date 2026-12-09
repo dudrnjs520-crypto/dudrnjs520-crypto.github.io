@@ -2,12 +2,44 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-09T13:04:27+09:00",
-  "updated_label": "12.09 13:04",
-  "count": 5,
-  "open_slots": 5,
+  "updated": "2026-12-09T16:24:04+09:00",
+  "updated_label": "12.09 16:24",
+  "count": 6,
+  "open_slots": 4,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-7869554357",
+      "store": "쿠팡",
+      "category": "생수·음료",
+      "title": "동원 샘물 무라벨, 2L, 60개",
+      "url": "https://link.coupang.com/a/jkVBUM6N7k",
+      "verified": "단가 검증",
+      "price": 32800,
+      "list_price": 49800,
+      "discount": 34,
+      "pack": "120L",
+      "unit": {
+        "basis": "1L",
+        "value": 273
+      },
+      "review_count": 332342,
+      "shipping": "내일(목) 도착",
+      "stats_60d": {
+        "avg": 15920,
+        "min": 211,
+        "max": 41400,
+        "count": 3,
+        "basis": "1L",
+        "current": 273,
+        "diff_pct": 98.3,
+        "window_days": 60,
+        "source": "알구몬 핫딜 이력"
+      },
+      "note": "2L 60개, 1L당 273원으로 34% 할인입니다.. 최근 60일 평균 1L당 15,920원 → 오늘 273원, 60일 최저 211원 (3건)",
+      "checked_at": "2026-12-09T16:24:04+09:00",
+      "checked_label": "12.09 16:24 확인"
+    },
     {
       "id": "coupang-8500309568",
       "store": "쿠팡",
