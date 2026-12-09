@@ -2,12 +2,44 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-09T00:55:22+09:00",
-  "updated_label": "12.09 00:55",
-  "count": 3,
-  "open_slots": 7,
+  "updated": "2026-12-09T09:14:05+09:00",
+  "updated_label": "12.09 09:14",
+  "count": 4,
+  "open_slots": 6,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-7323282203",
+      "store": "쿠팡",
+      "category": "생수·음료",
+      "title": "광동진한헛개차 무라벨 그린, 1.5L, 12개",
+      "url": "https://link.coupang.com/a/jkqSKI5H8C",
+      "verified": "단가 검증",
+      "price": 16990,
+      "list_price": 23980,
+      "discount": 29,
+      "pack": "18L",
+      "unit": {
+        "basis": "1L",
+        "value": 944
+      },
+      "review_count": 17206,
+      "shipping": "내일(목) 12/10 도착",
+      "stats_60d": {
+        "avg": 1395,
+        "min": 831,
+        "max": 1959,
+        "count": 2,
+        "basis": "1L",
+        "current": 944,
+        "diff_pct": 32.3,
+        "window_days": 60,
+        "source": "알구몬 핫딜 이력"
+      },
+      "note": "1.5L 12개, 1L당 944원에 29% 할인입니다.. 최근 60일 평균 1L당 1,395원 → 오늘 944원, 60일 최저 831원 (2건)",
+      "checked_at": "2026-12-09T09:14:04+09:00",
+      "checked_label": "12.09 09:14 확인"
+    },
     {
       "id": "coupang-7519669094",
       "store": "쿠팡",
