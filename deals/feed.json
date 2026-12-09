@@ -2,12 +2,39 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-09T19:23:59+09:00",
-  "updated_label": "12.09 19:23",
-  "count": 7,
-  "open_slots": 3,
+  "updated": "2026-12-10T08:34:05+09:00",
+  "updated_label": "12.10 08:34",
+  "count": 8,
+  "open_slots": 2,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-9867602617",
+      "store": "쿠팡",
+      "category": "주방세제|세탁세제|물티슈|기저귀|생수·음료|식품|욕실·위생|청소용품|주방용품|육아|기타",
+      "title": "모리나가 소금카라멜 시오카라멜 83g X 6개, 83g, 6개",
+      "url": "https://link.coupang.com/a/jl2VLaMMVw",
+      "verified": "단가 검증",
+      "price": 13350,
+      "pack": "498g",
+      "unit": {
+        "basis": "100g",
+        "value": 2681
+      },
+      "ladder": [
+        {
+          "qty": 12,
+          "total": 24630,
+          "per": 2053
+        }
+      ],
+      "ladder_unit": "100g",
+      "review_count": 1507,
+      "shipping": "내일(금) 도착",
+      "note": "단가·구성·할인 사실만 담은 한 줄(존댓말, 40자 이내)",
+      "checked_at": "2026-12-10T08:34:05+09:00",
+      "checked_label": "12.10 08:34 확인"
+    },
     {
       "id": "coupang-8774356123",
       "store": "쿠팡",
