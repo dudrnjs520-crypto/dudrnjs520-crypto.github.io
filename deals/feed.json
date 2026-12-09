@@ -2,12 +2,33 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-09T16:24:04+09:00",
-  "updated_label": "12.09 16:24",
-  "count": 6,
-  "open_slots": 4,
+  "updated": "2026-12-09T19:23:59+09:00",
+  "updated_label": "12.09 19:23",
+  "count": 7,
+  "open_slots": 3,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-8774356123",
+      "store": "쿠팡",
+      "category": "식품",
+      "title": "MODOOJ 초코킥, 15g, 30개",
+      "url": "https://link.coupang.com/a/jk8s0ULKSq",
+      "verified": "단가 검증",
+      "price": 6700,
+      "list_price": 16000,
+      "discount": 58,
+      "pack": "450g",
+      "unit": {
+        "basis": "100g",
+        "value": 1489
+      },
+      "review_count": 1295,
+      "shipping": "내일(목) 12/10 도착",
+      "note": "30개 6,700원, 100g당 1,489원이에요.",
+      "checked_at": "2026-12-09T19:23:59+09:00",
+      "checked_label": "12.09 19:23 확인"
+    },
     {
       "id": "coupang-7869554357",
       "store": "쿠팡",
