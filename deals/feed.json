@@ -2,12 +2,44 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-10T08:34:05+09:00",
-  "updated_label": "12.10 08:34",
-  "count": 8,
-  "open_slots": 2,
+  "updated": "2026-12-10T14:34:19+09:00",
+  "updated_label": "12.10 14:34",
+  "count": 9,
+  "open_slots": 1,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-6714273287",
+      "store": "쿠팡",
+      "category": "주방세제|세탁세제|물티슈|기저귀|생수·음료|식품|욕실·위생|청소용품|주방용품|육아|기타",
+      "title": "첵스초코 오곡으로 만든 시리얼, 1.2kg, 1개",
+      "url": "https://link.coupang.com/a/jmsFHGa9f2",
+      "verified": "단가 검증",
+      "price": 7690,
+      "list_price": 14680,
+      "discount": 47,
+      "pack": "1.2kg",
+      "unit": {
+        "basis": "100g",
+        "value": 641
+      },
+      "review_count": 169781,
+      "shipping": "내일(금) 도착",
+      "stats_60d": {
+        "avg": 893,
+        "min": 707,
+        "max": 1129,
+        "count": 6,
+        "basis": "100g",
+        "current": 641,
+        "diff_pct": 28.2,
+        "window_days": 60,
+        "source": "알구몬 핫딜 이력"
+      },
+      "note": "단가·구성·할인 사실만 담은 한 줄(존댓말, 40자 이내). 최근 60일 평균 100g당 893원 → 오늘 641원, 60일 최저 707원 (6건)",
+      "checked_at": "2026-12-10T14:34:18+09:00",
+      "checked_label": "12.10 14:34 확인"
+    },
     {
       "id": "coupang-9867602617",
       "store": "쿠팡",
