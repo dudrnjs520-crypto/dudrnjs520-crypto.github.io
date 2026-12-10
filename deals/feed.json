@@ -2,12 +2,33 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-10T16:24:08+09:00",
-  "updated_label": "12.10 16:24",
-  "count": 10,
+  "updated": "2026-12-10T17:54:12+09:00",
+  "updated_label": "12.10 17:54",
+  "count": 11,
   "open_slots": 0,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-9685423390",
+      "store": "쿠팡",
+      "category": "생수·음료",
+      "title": "배스킨라빈스 민트초코 우유, 190ml, 24개",
+      "url": "https://link.coupang.com/a/jmGXkcLolM",
+      "verified": "단가 검증",
+      "price": 11920,
+      "list_price": 18900,
+      "discount": 36,
+      "pack": "4.6L",
+      "unit": {
+        "basis": "100ml",
+        "value": 261
+      },
+      "review_count": 3574,
+      "shipping": "내일(금) 12/11 도착",
+      "note": "24개 11,920원, 개당 약 497원이에요.",
+      "checked_at": "2026-12-10T17:54:12+09:00",
+      "checked_label": "12.10 17:54 확인"
+    },
     {
       "id": "coupang-8180215449",
       "store": "쿠팡",
