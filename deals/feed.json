@@ -2,12 +2,33 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-12T16:33:48+09:00",
-  "updated_label": "12.12 16:33",
-  "count": 13,
+  "updated": "2026-12-12T17:23:47+09:00",
+  "updated_label": "12.12 17:23",
+  "count": 14,
   "open_slots": 0,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-37612",
+      "store": "쿠팡",
+      "category": "식품",
+      "title": "청우식품 참깨스틱 진, 220g, 2개",
+      "url": "https://link.coupang.com/a/jpYAPGWDlc",
+      "verified": "단가 검증",
+      "price": 4360,
+      "list_price": 5500,
+      "discount": 20,
+      "pack": "440g",
+      "unit": {
+        "basis": "100g",
+        "value": 991
+      },
+      "review_count": 44975,
+      "shipping": "내일(일) 새벽 도착",
+      "note": "220g 2개에 4,360원, 100g당 991원입니다.",
+      "checked_at": "2026-12-12T17:23:47+09:00",
+      "checked_label": "12.12 17:23 확인"
+    },
     {
       "id": "coupang-7420809688",
       "store": "쿠팡",
