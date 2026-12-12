@@ -2,12 +2,44 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-12T09:34:00+09:00",
-  "updated_label": "12.12 09:34",
-  "count": 12,
+  "updated": "2026-12-12T16:33:48+09:00",
+  "updated_label": "12.12 16:33",
+  "count": 13,
   "open_slots": 0,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-7420809688",
+      "store": "쿠팡",
+      "category": "생수·음료",
+      "title": "하늘보리 에코 무라벨, 500ml, 20개",
+      "url": "https://link.coupang.com/a/jpU1nzdBkq",
+      "verified": "단가 검증",
+      "price": 14460,
+      "list_price": 22900,
+      "discount": 36,
+      "pack": "10L",
+      "unit": {
+        "basis": "1L",
+        "value": 1446
+      },
+      "review_count": 62195,
+      "shipping": "내일(일) 12/13 도착",
+      "stats_60d": {
+        "avg": 9306,
+        "min": 664,
+        "max": 24480,
+        "count": 7,
+        "basis": "1L",
+        "current": 1446,
+        "diff_pct": 84.5,
+        "window_days": 60,
+        "source": "알구몬 핫딜 이력"
+      },
+      "note": "500ml 20개, 개당 723원·정가 대비 36% 할인입니다.. 최근 60일 평균 1L당 9,306원 → 오늘 1,446원, 60일 최저 664원 (7건)",
+      "checked_at": "2026-12-12T16:33:48+09:00",
+      "checked_label": "12.12 16:33 확인"
+    },
     {
       "id": "coupang-6959793257",
       "store": "쿠팡",
