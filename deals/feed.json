@@ -2,12 +2,46 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-12T17:23:47+09:00",
-  "updated_label": "12.12 17:23",
-  "count": 14,
+  "updated": "2026-12-12T18:54:40+09:00",
+  "updated_label": "12.12 18:54",
+  "count": 15,
   "open_slots": 0,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-6751052059",
+      "store": "쿠팡",
+      "category": "식품",
+      "title": "오리온 콤보 12 PACKS 과자세트, 미쯔블랙 6p + ..., 1세트",
+      "url": "https://link.coupang.com/a/jp45aHta68",
+      "verified": "단가 검증",
+      "price": 6840,
+      "list_price": 7200,
+      "discount": 5,
+      "pack": "1세트",
+      "unit": {
+        "basis": "1세트",
+        "value": 6840
+      },
+      "ladder": [
+        {
+          "qty": 10,
+          "total": 65000,
+          "per": 6500
+        },
+        {
+          "qty": 12,
+          "total": 77400,
+          "per": 6450
+        }
+      ],
+      "ladder_unit": "1세트",
+      "review_count": 24142,
+      "shipping": "내일(일) 새벽 도착",
+      "note": "12팩 구성, 1팩당 570원으로 5% 할인입니다.",
+      "checked_at": "2026-12-12T18:54:39+09:00",
+      "checked_label": "12.12 18:54 확인"
+    },
     {
       "id": "coupang-37612",
       "store": "쿠팡",
