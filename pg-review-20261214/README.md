@@ -1,5 +1,13 @@
 # PROJECT GOD 검수 자료 (2026-12-14)
 
+## 영상 (2026-12-14 실빌드 c1544b, 화면 밖 실행, 테스트 마우스 실제 입력)
+- 편집 없는 연속 플레이 3분 18초 (4fps 틱 캡처): https://dudrnjs520-crypto.github.io/pg-review-20261214/video/project_god_play_3m.mp4
+- 위 영상의 26.0~37.0초 구간 = 권능 집행 직전~직후 10초(같은 사건·같은 주민): https://dudrnjs520-crypto.github.io/pg-review-20261214/video/project_god_bolt_10s.mp4
+- 같은 구간 확대: https://dudrnjs520-crypto.github.io/pg-review-20261214/video/project_god_bolt_10s_zoom.mp4
+- 프레임별 틱·초 표: https://dudrnjs520-crypto.github.io/pg-review-20261214/play_3m_times.csv
+- 사건 타임스탬프: 0:28 늑대 습격/요청 전, 0:30 요청(틱440), 0:31.5 번개 명중(틱452, 두려움 0.43→0.67), 0:32 불붙음, 0:40 "하늘이 불 속으로" 결과 카드
+- 캡처 한계: 게임 창이 숨김 상태라 화면 녹화 불가. 게임이 틱마다 남긴 그림을 이어 붙여 초당 약 4장.
+
 claude-dev 최신 `affe3ac`(c1543) 기준. 모든 이미지는 실빌드 1080p 캡처.
 
 - 하이라이트(편집본, 51.9초): https://dudrnjs520-crypto.github.io/pg-review-20261214/video/project_god_highlight_1m.mp4
