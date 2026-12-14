@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /pg-review-20261214/
 
 Sitemap: https://dudrnjs520-crypto.github.io/sitemap.xml
