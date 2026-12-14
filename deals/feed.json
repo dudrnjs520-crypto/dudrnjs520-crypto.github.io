@@ -2,12 +2,44 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-14T22:33:48+09:00",
-  "updated_label": "12.14 22:33",
-  "count": 22,
+  "updated": "2026-12-15T08:33:58+09:00",
+  "updated_label": "12.15 08:33",
+  "count": 23,
   "open_slots": 0,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-8157281990",
+      "store": "쿠팡",
+      "category": "생수·음료",
+      "title": "웅진빅토리아 더빅토리아 자두 탄산음료, 500ml, 20개",
+      "url": "https://link.coupang.com/a/julqYHaapo",
+      "verified": "단가 검증",
+      "price": 8930,
+      "list_price": 20000,
+      "discount": 55,
+      "pack": "10L",
+      "unit": {
+        "basis": "1L",
+        "value": 893
+      },
+      "review_count": 7743,
+      "shipping": "내일(수) 12/16 도착",
+      "stats_60d": {
+        "avg": 894,
+        "min": 832,
+        "max": 959,
+        "count": 4,
+        "basis": "1L",
+        "current": 893,
+        "diff_pct": 0.1,
+        "window_days": 60,
+        "source": "알구몬 핫딜 이력"
+      },
+      "note": "500ml 20개에 8,930원, 개당 약 447원이에요.",
+      "checked_at": "2026-12-15T08:33:57+09:00",
+      "checked_label": "12.15 08:33 확인"
+    },
     {
       "id": "coupang-6597783961",
       "store": "쿠팡",
