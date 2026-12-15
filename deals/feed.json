@@ -2,12 +2,54 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-15T11:14:29+09:00",
-  "updated_label": "12.15 11:14",
-  "count": 25,
+  "updated": "2026-12-15T12:04:09+09:00",
+  "updated_label": "12.15 12:04",
+  "count": 26,
   "open_slots": 0,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-8436908531",
+      "store": "쿠팡",
+      "category": "식품",
+      "title": "KitKat 산타 초콜릿, 116g, 1개",
+      "url": "https://link.coupang.com/a/juAsawkjbo",
+      "verified": "단가 검증",
+      "price": 8980,
+      "pack": "116g",
+      "unit": {
+        "basis": "100g",
+        "value": 7741
+      },
+      "ladder": [
+        {
+          "qty": 2,
+          "total": 9600,
+          "per": 4800
+        },
+        {
+          "qty": 3,
+          "total": 14400,
+          "per": 4800
+        },
+        {
+          "qty": 4,
+          "total": 19210,
+          "per": 4803
+        },
+        {
+          "qty": 5,
+          "total": 24020,
+          "per": 4804
+        }
+      ],
+      "ladder_unit": "100g",
+      "review_count": 1090,
+      "shipping": "내일(수) 12/16 도착",
+      "note": "2개 9,600원으로 100g당 약 4,138원이에요.",
+      "checked_at": "2026-12-15T12:04:08+09:00",
+      "checked_label": "12.15 12:04 확인"
+    },
     {
       "id": "coupang-7915252576",
       "store": "쿠팡",
