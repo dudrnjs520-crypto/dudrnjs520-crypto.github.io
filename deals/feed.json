@@ -2,12 +2,51 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-15T12:04:09+09:00",
-  "updated_label": "12.15 12:04",
-  "count": 26,
+  "updated": "2026-12-15T14:34:36+09:00",
+  "updated_label": "12.15 14:34",
+  "count": 27,
   "open_slots": 0,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-27519633",
+      "store": "쿠팡",
+      "category": "식품",
+      "title": "오리온 다이제 미니 초코, 240g, 2개",
+      "url": "https://link.coupang.com/a/juLcKg3Way",
+      "verified": "단가 검증",
+      "price": 6290,
+      "list_price": 7500,
+      "discount": 16,
+      "pack": "480g",
+      "unit": {
+        "basis": "100g",
+        "value": 1310
+      },
+      "ladder": [
+        {
+          "qty": 4,
+          "total": 12060,
+          "per": 3015
+        },
+        {
+          "qty": 5,
+          "total": 14700,
+          "per": 2940
+        },
+        {
+          "qty": 6,
+          "total": 17340,
+          "per": 2890
+        }
+      ],
+      "ladder_unit": "100g",
+      "review_count": 13172,
+      "shipping": "내일(수) 도착",
+      "note": "240g 2개 6,290원, 100g당 1,310원이에요.",
+      "checked_at": "2026-12-15T14:34:35+09:00",
+      "checked_label": "12.15 14:34 확인"
+    },
     {
       "id": "coupang-8436908531",
       "store": "쿠팡",
