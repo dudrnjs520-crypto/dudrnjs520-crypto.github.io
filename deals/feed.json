@@ -2,12 +2,33 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-15T08:44:17+09:00",
-  "updated_label": "12.15 08:44",
-  "count": 24,
+  "updated": "2026-12-15T11:14:29+09:00",
+  "updated_label": "12.15 11:14",
+  "count": 25,
   "open_slots": 0,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-7915252576",
+      "store": "쿠팡",
+      "category": "생수·음료",
+      "title": "오란씨 오렌지 탄산음료, 250ml, 30개",
+      "url": "https://link.coupang.com/a/juwUafje7E",
+      "verified": "단가 검증",
+      "price": 10500,
+      "list_price": 15000,
+      "discount": 30,
+      "pack": "7.5L",
+      "unit": {
+        "basis": "1L",
+        "value": 1400
+      },
+      "review_count": 4799,
+      "shipping": "내일(수) 도착",
+      "note": "250ml 30개, 개당 350원(100ml당 140원)이에요.",
+      "checked_at": "2026-12-15T11:14:28+09:00",
+      "checked_label": "12.15 11:14 확인"
+    },
     {
       "id": "coupang-8449987505",
       "store": "쿠팡",
