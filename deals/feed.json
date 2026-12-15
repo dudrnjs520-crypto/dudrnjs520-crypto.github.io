@@ -2,12 +2,41 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-16T07:54:20+09:00",
-  "updated_label": "12.16 07:54",
-  "count": 28,
+  "updated": "2026-12-16T08:24:06+09:00",
+  "updated_label": "12.16 08:24",
+  "count": 29,
   "open_slots": 0,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-9296665118",
+      "store": "쿠팡",
+      "category": "생수·음료",
+      "title": "비타500 광동 이온킥 제로 이온음료, 500ml, 20개",
+      "url": "https://link.coupang.com/a/jvZDaoustE",
+      "verified": "단가 검증",
+      "price": 19160,
+      "list_price": 29900,
+      "discount": 35,
+      "pack": "10L",
+      "unit": {
+        "basis": "1L",
+        "value": 1916
+      },
+      "ladder": [
+        {
+          "qty": 24,
+          "total": 20890,
+          "per": 870
+        }
+      ],
+      "ladder_unit": "1L",
+      "review_count": 10760,
+      "shipping": "내일(목) 새벽 도착",
+      "note": "500ml 20개 구성으로 개당 958원, 35% 할인입니다.",
+      "checked_at": "2026-12-16T08:24:05+09:00",
+      "checked_label": "12.16 08:24 확인"
+    },
     {
       "id": "coupang-9371774",
       "store": "쿠팡",
