@@ -2,12 +2,52 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-17T08:44:20+09:00",
-  "updated_label": "12.17 08:44",
-  "count": 37,
+  "updated": "2026-12-17T08:54:39+09:00",
+  "updated_label": "12.17 08:54",
+  "count": 38,
   "open_slots": 0,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-4590016491",
+      "store": "쿠팡",
+      "category": "식품",
+      "title": "롯데웰푸드 빈츠, 204g, 2개",
+      "url": "https://link.coupang.com/a/jxGIkCp2k0",
+      "verified": "단가 검증",
+      "price": 7200,
+      "list_price": 11400,
+      "discount": 36,
+      "pack": "408g",
+      "unit": {
+        "basis": "100g",
+        "value": 1765
+      },
+      "ladder": [
+        {
+          "qty": 6,
+          "total": 19520,
+          "per": 3253
+        }
+      ],
+      "ladder_unit": "100g",
+      "review_count": 62182,
+      "shipping": "오늘(목) 도착",
+      "stats_60d": {
+        "avg": 2733,
+        "min": 2328,
+        "max": 3137,
+        "count": 2,
+        "basis": "100g",
+        "current": 1765,
+        "diff_pct": 35.4,
+        "window_days": 60,
+        "source": "알구몬 핫딜 이력"
+      },
+      "note": "204g 2개에 7,200원, 100g당 1,765원입니다.",
+      "checked_at": "2026-12-17T08:54:39+09:00",
+      "checked_label": "12.17 08:54 확인"
+    },
     {
       "id": "coupang-8830227246",
       "store": "쿠팡",
