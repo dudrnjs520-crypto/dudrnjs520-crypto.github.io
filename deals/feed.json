@@ -2,12 +2,33 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-17T08:14:24+09:00",
-  "updated_label": "12.17 08:14",
-  "count": 34,
+  "updated": "2026-12-17T08:34:22+09:00",
+  "updated_label": "12.17 08:34",
+  "count": 35,
   "open_slots": 0,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-393797",
+      "store": "쿠팡",
+      "category": "생수·음료",
+      "title": "태양의마테차, 500ml, 24개",
+      "url": "https://link.coupang.com/a/jxFgANllqC",
+      "verified": "단가 검증",
+      "price": 11990,
+      "list_price": 18600,
+      "discount": 35,
+      "pack": "12L",
+      "unit": {
+        "basis": "1L",
+        "value": 999
+      },
+      "review_count": 22844,
+      "shipping": "내일(금) 새벽 도착",
+      "note": "500ml 24개에 11,990원, 개당 약 500원입니다.",
+      "checked_at": "2026-12-17T08:34:22+09:00",
+      "checked_label": "12.17 08:34 확인"
+    },
     {
       "id": "coupang-8087630748",
       "store": "쿠팡",
