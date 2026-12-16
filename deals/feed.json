@@ -2,12 +2,33 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-16T15:14:31+09:00",
-  "updated_label": "12.16 15:14",
-  "count": 32,
+  "updated": "2026-12-16T15:24:13+09:00",
+  "updated_label": "12.16 15:24",
+  "count": 33,
   "open_slots": 0,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-9459524595",
+      "store": "쿠팡",
+      "category": "식품",
+      "title": "롯데웰푸드 크런키 초코바 미니 4p, 405g, 4개",
+      "url": "https://link.coupang.com/a/jwtEvIvhmK",
+      "verified": "단가 검증",
+      "price": 28440,
+      "list_price": 31600,
+      "discount": 10,
+      "pack": "1.6kg",
+      "unit": {
+        "basis": "100g",
+        "value": 1756
+      },
+      "review_count": 189,
+      "shipping": "모레(금) 도착",
+      "note": "405g 4개에 28,440원, 100g당 1,756원이에요.",
+      "checked_at": "2026-12-16T15:24:13+09:00",
+      "checked_label": "12.16 15:24 확인"
+    },
     {
       "id": "coupang-6956566517",
       "store": "쿠팡",
