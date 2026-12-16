@@ -2,12 +2,51 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-17T08:36:07+09:00",
-  "updated_label": "12.17 08:36",
-  "count": 36,
+  "updated": "2026-12-17T08:44:20+09:00",
+  "updated_label": "12.17 08:44",
+  "count": 37,
   "open_slots": 0,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-8830227246",
+      "store": "쿠팡",
+      "category": "식품",
+      "title": "다향 1등급 훈제 오리 슬라이스, 600g, 1개",
+      "url": "https://link.coupang.com/a/jxFYIDOzjE",
+      "verified": "단가 검증",
+      "price": 9900,
+      "list_price": 16900,
+      "discount": 41,
+      "pack": "600g",
+      "unit": {
+        "basis": "100g",
+        "value": 1650
+      },
+      "ladder": [
+        {
+          "qty": 2,
+          "total": 13760,
+          "per": 6880
+        },
+        {
+          "qty": 3,
+          "total": 20640,
+          "per": 6880
+        },
+        {
+          "qty": 4,
+          "total": 27520,
+          "per": 6880
+        }
+      ],
+      "ladder_unit": "100g",
+      "review_count": 346713,
+      "shipping": "오늘(목) 도착",
+      "note": "600g 2개 13,760원, 100g당 약 1,147원이에요.",
+      "checked_at": "2026-12-17T08:44:19+09:00",
+      "checked_label": "12.17 08:44 확인"
+    },
     {
       "id": "coupang-7566747125",
       "store": "쿠팡",
