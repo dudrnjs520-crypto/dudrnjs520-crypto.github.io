@@ -2,12 +2,33 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-16T11:44:31+09:00",
-  "updated_label": "12.16 11:44",
-  "count": 31,
+  "updated": "2026-12-16T15:14:31+09:00",
+  "updated_label": "12.16 15:14",
+  "count": 32,
   "open_slots": 0,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-6956566517",
+      "store": "쿠팡",
+      "category": "생수·음료",
+      "title": "곰곰 고소한 보리차 무라벨, 500ml, 20개",
+      "url": "https://link.coupang.com/a/jwsXvDfMrc",
+      "verified": "단가 검증",
+      "price": 9650,
+      "list_price": 28600,
+      "discount": 66,
+      "pack": "10L",
+      "unit": {
+        "basis": "1L",
+        "value": 965
+      },
+      "review_count": 35906,
+      "shipping": "내일(목) 도착",
+      "note": "500ml 20개, 개당 약 483원으로 66% 할인입니다.",
+      "checked_at": "2026-12-16T15:14:30+09:00",
+      "checked_label": "12.16 15:14 확인"
+    },
     {
       "id": "coupang-6080992569",
       "store": "쿠팡",
