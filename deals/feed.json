@@ -2,12 +2,33 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-17T08:54:39+09:00",
-  "updated_label": "12.17 08:54",
-  "count": 38,
+  "updated": "2026-12-17T13:23:31+09:00",
+  "updated_label": "12.17 13:23",
+  "count": 39,
   "open_slots": 0,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-183498155",
+      "store": "쿠팡",
+      "category": "식품",
+      "title": "킨더 부에노 미니, 97g, 1개",
+      "url": "https://link.coupang.com/a/jxZVEuqXqC",
+      "verified": "단가 검증",
+      "price": 3980,
+      "list_price": 5900,
+      "discount": 32,
+      "pack": "97g",
+      "unit": {
+        "basis": "100g",
+        "value": 4103
+      },
+      "review_count": 4015,
+      "shipping": "내일(금) 12/18 도착",
+      "note": "100g당 4,103원으로 정가 대비 32% 할인돼요.",
+      "checked_at": "2026-12-17T13:23:31+09:00",
+      "checked_label": "12.17 13:23 확인"
+    },
     {
       "id": "coupang-4590016491",
       "store": "쿠팡",
