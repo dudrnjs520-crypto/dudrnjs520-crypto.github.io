@@ -2,12 +2,31 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-17T13:34:10+09:00",
-  "updated_label": "12.17 13:34",
-  "count": 40,
+  "updated": "2026-12-17T14:44:05+09:00",
+  "updated_label": "12.17 14:44",
+  "count": 41,
   "open_slots": 0,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-7677080490",
+      "store": "쿠팡",
+      "category": "식품",
+      "title": "포스트 콘푸라이트, 600g, 1개",
+      "url": "https://link.coupang.com/a/jx5Gui5pDg",
+      "verified": "단가 검증",
+      "price": 3820,
+      "pack": "600g",
+      "unit": {
+        "basis": "100g",
+        "value": 637
+      },
+      "review_count": 111356,
+      "shipping": "내일(금) 새벽 도착",
+      "note": "600g 1개 3,820원, 100g당 637원이에요.",
+      "checked_at": "2026-12-17T14:44:04+09:00",
+      "checked_label": "12.17 14:44 확인"
+    },
     {
       "id": "coupang-3986136",
       "store": "쿠팡",
