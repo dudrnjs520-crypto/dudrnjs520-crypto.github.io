@@ -2,12 +2,44 @@
   "brand": "실구매 핫딜",
   "by": "@choyeonggwon5",
   "tagline": "육아·살림, 100g·100ml·1개당 단가로만 비교합니다",
-  "updated": "2026-12-17T13:23:31+09:00",
-  "updated_label": "12.17 13:23",
-  "count": 39,
+  "updated": "2026-12-17T13:34:10+09:00",
+  "updated_label": "12.17 13:34",
+  "count": 40,
   "open_slots": 0,
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "coupang-3986136",
+      "store": "쿠팡",
+      "category": "식품",
+      "title": "꽃게랑 오리지널맛, 70g, 4개",
+      "url": "https://link.coupang.com/a/jx0GOcwiI0",
+      "verified": "단가 검증",
+      "price": 4980,
+      "pack": "280g",
+      "unit": {
+        "basis": "100g",
+        "value": 1779
+      },
+      "ladder": [
+        {
+          "qty": 5,
+          "total": 5590,
+          "per": 1118
+        },
+        {
+          "qty": 6,
+          "total": 5640,
+          "per": 940
+        }
+      ],
+      "ladder_unit": "100g",
+      "review_count": 11138,
+      "shipping": "내일(금) 새벽 도착",
+      "note": "4개는 개당 1,245원, 6개는 940원이에요.",
+      "checked_at": "2026-12-17T13:34:09+09:00",
+      "checked_label": "12.17 13:34 확인"
+    },
     {
       "id": "coupang-183498155",
       "store": "쿠팡",
